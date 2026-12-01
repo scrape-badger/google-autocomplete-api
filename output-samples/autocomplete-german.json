@@ -1,0 +1,77 @@
+{
+  "suggestions": [
+    {
+      "value": "wie kann man",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man den cortisolspiegel senken",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man testen ob eier noch gut sind",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man schnell geld verdienen",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man am schnellsten abnehmen",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man den blutdruck senken",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man aus der kirche austreten",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man am besten abnehmen",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man gelöschte whatsapp-nachrichten von anderen wiederherstellen",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "wie kann man jemand so krass vermissen",
+      "relevance": null,
+      "entity_name": "wie kann man jemand so krass vermissen",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_f7XTrX_J6MHx2zUApD-etNv5LfzdC5SJ4xgFicddCg&s=10",
+      "type": "entity"
+    }
+  ],
+  "query": "wie kann man",
+  "language": "de",
+  "country": "de"
+}

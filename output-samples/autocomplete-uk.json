@@ -1,0 +1,77 @@
+{
+  "suggestions": [
+    {
+      "value": "best pizza near me",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza dough recipe",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza london",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza in the world 2026",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza oven",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza in the world",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza dough recipe for pizza oven",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza in new york",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "best pizza in naples",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    }
+  ],
+  "query": "best pizza",
+  "language": "en",
+  "country": "gb"
+}

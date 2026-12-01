@@ -1,0 +1,77 @@
+{
+  "suggestions": [
+    {
+      "value": "iphone 17",
+      "relevance": null,
+      "entity_name": "iPhone 17",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzp3RO3_BNaCnjh6yWfWWBByuB0y9BppU10QXHayTRtw&s=10",
+      "type": "entity"
+    },
+    {
+      "value": "iphone 17 pro max",
+      "relevance": null,
+      "entity_name": "Apple iPhone 17 Pro Max",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStKmxcO5fYtndZPDgylnWf-tgJ_I-QisbCUQvJjIIOr4ntVMzkPgotpBG-nQ&s=10",
+      "type": "entity"
+    },
+    {
+      "value": "iphone 17 pro max vs iphone 18 pro max",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "iphone 17 pro",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "iphone 17e",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "stock"
+    },
+    {
+      "value": "iphone 17 pro vs iphone 18 pro",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "iphone 17 pro max price in usa",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "iphone 17 colors",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "iphone 17 pro max case",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
+    },
+    {
+      "value": "iphone 17 case",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "stock"
+    }
+  ],
+  "query": "iphone 17",
+  "language": "en",
+  "country": "us"
+}
