@@ -36,13 +36,6 @@
       "type": "query"
     },
     {
-      "value": "wie kann man den blutdruck senken",
-      "relevance": null,
-      "entity_name": null,
-      "thumbnail": null,
-      "type": "query"
-    },
-    {
       "value": "wie kann man aus der kirche austreten",
       "relevance": null,
       "entity_name": null,
@@ -50,7 +43,7 @@
       "type": "query"
     },
     {
-      "value": "wie kann man am besten abnehmen",
+      "value": "wie kann man den blutdruck senken",
       "relevance": null,
       "entity_name": null,
       "thumbnail": null,
@@ -69,6 +62,13 @@
       "entity_name": "wie kann man jemand so krass vermissen",
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_f7XTrX_J6MHx2zUApD-etNv5LfzdC5SJ4xgFicddCg&s=10",
       "type": "entity"
+    },
+    {
+      "value": "wie kann man am besten abnehmen",
+      "relevance": null,
+      "entity_name": null,
+      "thumbnail": null,
+      "type": "query"
     }
   ],
   "query": "wie kann man",

@@ -1,14 +1,7 @@
 {
   "suggestions": [
     {
-      "value": "best pizza near me",
-      "relevance": null,
-      "entity_name": null,
-      "thumbnail": null,
-      "type": "query"
-    },
-    {
-      "value": "best pizza dough recipe",
+      "value": "best pizza vilnius",
       "relevance": null,
       "entity_name": null,
       "thumbnail": null,
@@ -22,7 +15,7 @@
       "type": "query"
     },
     {
-      "value": "best pizza in the world 2026",
+      "value": "best pizza near me",
       "relevance": null,
       "entity_name": null,
       "thumbnail": null,
@@ -36,7 +29,7 @@
       "type": "query"
     },
     {
-      "value": "best pizza oven",
+      "value": "best pizza in the world 2026",
       "relevance": null,
       "entity_name": null,
       "thumbnail": null,
@@ -50,21 +43,28 @@
       "type": "query"
     },
     {
-      "value": "best pizza dough recipe for pizza oven",
+      "value": "best pizza dough recipe",
       "relevance": null,
       "entity_name": null,
       "thumbnail": null,
       "type": "query"
     },
     {
-      "value": "best pizza in new york",
+      "value": "best pizza manchester",
       "relevance": null,
       "entity_name": null,
       "thumbnail": null,
       "type": "query"
     },
     {
-      "value": "best pizza in naples",
+      "value": "best pizza blyth",
+      "relevance": null,
+      "entity_name": "best pizza blyth",
+      "thumbnail": null,
+      "type": "entity"
+    },
+    {
+      "value": "best pizza edinburgh",
       "relevance": null,
       "entity_name": null,
       "thumbnail": null,
